@@ -1,0 +1,5 @@
+Model,Accuracy
+Logistic Regression,83.33
+SVM,85.0
+Random Forest,85.0
+XGBoost,81.67
